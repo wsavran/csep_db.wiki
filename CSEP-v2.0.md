@@ -1,0 +1,1 @@
+This unique facility will accelerate progress in prediction research by functioning as a new type of environment for pre- diction experiments: a virtual, distributed laboratory (collaboratory) with a cyber-infrastructure adequate to support a global program of research on earthquake predictability.
