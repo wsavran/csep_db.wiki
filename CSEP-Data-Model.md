@@ -39,13 +39,14 @@ CSEP Data Modeling (Make GitHub repository)
 
 **EvalulationTypes**
   - evaluation_type_id <int> <required> <primary> <auto>
-  - name <string>
-  - type <string> : simulation, rate-based, etc.
-
+  
 **Evalulations**
   - evaluation_id <int> <required> <primary> <auto>
   - evaluation_types_id <int> <foreign>
   - scheduled_event_id <int> <foreign>
+  - name <string>
+  - type <string> : simulation, rate-based, etc.
+
 
 **ScheduledEvents**
   - scheduledevent_id
