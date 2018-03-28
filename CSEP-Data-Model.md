@@ -1,5 +1,3 @@
-CSEP Data Modeling (Make GitHub repository)
-
 **Query Ideas:**
   - given a forecast group name provide list of forecasts in the group
   - given a forecast group name provide list of evaluations run on forecasts in the group
