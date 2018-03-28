@@ -34,6 +34,9 @@
   - dispatcher_forecastgroup_id <int> <required> <primary> <auto>
   - dispatcher_id <int> <foreign_key>
   - forecastgroup_id <int> <foreign_key>
+
+**EvalulationTypes**
+  - evaluation_type_id <int> <required> <primary> <auto>
   
 **Evalulations**
   - evaluation_id <int> <required> <primary> <auto>
