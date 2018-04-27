@@ -10,4 +10,5 @@ notes (possible changes to schema):
    3. catalog data source: not apparent for a given forecast, but seems to be defined in $CENTERCODE/TestingCenterConfiguration using a Python file. i presume this database will also be used to help guide preprocessing, so how do we handle the data files for missing forecasts? share from other forecasts in same group on same day? use different data source?
    4. how do we solve the backward association problem? say we have an archived forecast file, how can we find the 
       associated meta data?  **answer**: meta data files exist alongside forecasts in the archive directory, and 
-      the runtime directory is listed as a command line argument of the dispatcher script.
+      the runtime directory is listed as a command line argument of the dispatcher script. possible gotcha: the 
+      file paths have changed due to symbolic link updates. can work with john yu to resolve some of these issues.
