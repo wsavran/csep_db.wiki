@@ -12,3 +12,6 @@ notes (possible changes to schema):
       associated meta data?  **answer**: meta data files exist alongside forecasts in the archive directory, and 
       the runtime directory is listed as a command line argument of the dispatcher script. possible gotcha: the 
       file paths have changed due to symbolic link updates. can work with john yu to resolve some of these issues.
+    5. normalize forecast and evaluation tables.
+        * separate "meta" data from forecast file so that expected forecast results can be populated first before 
+          filling out the associated meta data.
