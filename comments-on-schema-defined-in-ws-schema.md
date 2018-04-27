@@ -1,0 +1,9 @@
+**in branch ws/schema database should be ready to accept data from csep.** <br>
+_next step:_ write scripts to extract, transfer, and load data from csep-nz into this database schema. 
+
+notes (possible changes to schema): 
+   1. make join table for datetimes. 
+        * advantages: could define a 'master' set of dates for csep1 decided on by the science groups. there are two types of dates: the date the forecast/evaluation provide rates/evaluations for, and the date the forecast/evaluation would be run. makes sense to have a "master" list of date-times that define the csep1 dataset. i will bring up the idea of 'master' datelist and forecast/evaluation list on the CSEP call next wednesday.
+        * disadvantages: shifts the focus from enumerating the csep system to defining the present/missing forecasts and evaluations that make up the csep1 data.
+   2. add dispatcher command line arguments to schema
+       * dispatcher script (\*.tcsh) might be difficult to track down, because the association problem is not straight-forward. can easy find the dispatcher commands used to generate a forecast, but not necessarily the (\*.tcsh) used to launch it. this could be used to reprocess old forecasts.
