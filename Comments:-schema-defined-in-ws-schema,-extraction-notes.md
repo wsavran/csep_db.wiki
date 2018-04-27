@@ -7,4 +7,4 @@ notes (possible changes to schema):
         * disadvantages: shifts the focus from enumerating the csep system to defining the present/missing forecasts and evaluations that make up the csep1 data.
    2. add dispatcher command line arguments to schema
        * dispatcher script (\*.tcsh) might be difficult to track down, because the association problem is not straight-forward. can easy find the dispatcher commands used to generate a forecast, but not necessarily the (\*.tcsh) used to launch it. this could be used to help reprocess old forecasts.
-   3. catalog data source: not apparent for a given forecast, but seems to be defined in $CENTERCODE/TestingCenterConfiguration using a Python file. 
+   3. catalog data source: not apparent for a given forecast, but seems to be defined in $CENTERCODE/TestingCenterConfiguration using a Python file. i presume this database will also be used to help guide preprocessing, so how do we handle the data files for missing forecasts? share from other forecasts in same group on same day? use different data source?
